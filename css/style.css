@@ -1,0 +1,471 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 3000;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
+}
+.header{
+    width: 100%;
+    height: 50;
+    background-color: rgba(2, 2, 66, 0.9);
+    position: fixed; 
+    z-index: 10;
+}
+.fa-solid {
+    color: #ffffff;
+    font-size: 22px;
+    margin-left: 25px;
+    margin-top: 13px;
+}
+input{
+    border-radius: 20px;
+    font-size: 18px;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    height: 28;
+   
+}
+.fa-magnifying-glass{
+    margin-left: -218px;
+    color: black;
+    font-size: 15px;
+}
+.fa-microphone{
+    color: #000;
+    margin-left: 170px;
+    margin-top: 5px;
+    font-size: 15px;
+    visibility: visible;
+}
+
+.header:hover .fa-microphone{
+    visibility: hidden;
+}
+ul{
+   list-style: nono;
+   float: right;
+   color: #ffffff;
+   text-transform: capitalize;
+   margin-top: 16px;
+   margin-right: 80px;
+   position: relative;
+}
+ul li{
+    display: inline-block;
+    margin-left: 35px;
+    position: relative;
+    display: inline-block;
+}
+
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.dropdown {
+    position: absolute;
+    width: 180px;
+    padding: 5px;
+    background-color: #0A192F;
+    text-align: center;
+    left: 0;
+    top: 150%;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.5s;
+    z-index: 50;
+    border: 3px solid #112240;
+    border-radius: 20px;
+    margin-bottom: 5px;
+}
+.dropdown li a {
+    color: #f9f9ff;
+    display: block;
+    padding: 15px 0px;
+    text-align: center;
+    font-size: 16px;
+    margin: 0;
+}
+
+.list-dropdown:hover .dropdown {
+    visibility: visible;
+    opacity: 1;
+}
+
+.dropdown li {
+    display:block;
+}
+
+.home{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../image/img11.jpg);
+    background-size: cover;
+}
+.home-overlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(2, 2, 66,0.7);
+}
+
+.home-content{
+   width: 40%;
+   position: absolute;
+   top:50%;
+   left: 50%;
+   transform: translate(-50%,-50%);
+   text-align: center;
+}
+.home-content h2{
+    color: azure;
+    font-size: 30px;
+}
+.home-content p{
+    color: rgb(225, 228, 231);
+    margin-top: 10px;
+   
+}
+.home-content button{
+ width: 100;
+    padding: 10px;
+    border-radius: 10px;
+   text-transform: capitalize;
+ 
+   cursor: pointer;
+   margin-top: 10px;
+}
+.home-content button:hover{
+    opacity: 0.7;
+}
+.home-btn1{
+    color:rgb(28, 28, 94) ;
+}
+.home-btn2{
+   
+    background-color: rgb(28, 28, 94);
+    color: #ffffff;
+}
+/* //////////////////////////////////////////////////////////////////////////ايمان */
+ .welcom{
+    width: 100%;
+    height: 100vh;
+   
+}
+strong{
+    font-size: 20px;
+}
+.content-what{
+
+    width: 50%;
+    height: 85%;
+    border: 2px solid rgb(13, 13, 100);
+    border-radius: 70px 10px;
+    margin-top: 60px;
+    margin-left: 40px;
+   
+}
+.content-what:hover{
+      background-color: rgb(2, 2, 66);
+      cursor: pointer;
+}
+.content-what:hover .tit-what{
+
+     color: rgb(235, 202, 131);
+}
+.content-what:hover .para-what1{
+
+     color: rgb(255, 231, 179);
+}
+.content-what:hover .list-what li {
+        color:rgb(255, 231, 179)    ;
+}
+
+.history{
+    width: 390;
+    height: 300;
+    border-radius: 70px 10px;
+    border: 2px solid rgb(15, 15, 109);
+    margin-left: 960px;
+    margin-top: -420;
+   
+}
+
+.history:hover {
+   
+     background-color: rgb(2, 2, 66);
+     cursor: pointer;
+     
+}
+.history:hover .tit-what2{
+    color: rgb(235, 202, 131);
+
+}
+.history:hover .para-history{
+    color: rgb(255, 231, 179);
+}
+.img-welcom{
+    width: 600;
+    height: 400;
+     margin-left: 860px;
+     margin-top: -700;
+    
+}
+
+.tit-what{
+   
+    margin-left: 180px;
+    margin-top: 20px;
+    color: rgb(2, 2, 66);
+}
+.para-what1{
+   margin-left: 12px;
+   margin-top: 10px;
+   color: rgb(12, 12, 96);
+
+}
+.titl-what{
+    color:rgb(2, 2, 66) ;
+    margin-top:20px ;
+    margin-left: 20px;
+}
+.list-what li{
+    color: rgb(12, 12, 96);
+    margin-left: 25px;
+    margin-top: 10px;
+}
+.tit-what2{
+    color: rgb(12, 12, 96);
+    margin-left: 150px;
+    margin-top: 20px;
+}
+.para-history{
+     margin-left: 12px;
+   margin-top: 10px;
+   color: rgb(12, 12, 96);
+}
+/*///////////////////////////////////////////////////////////////////////////ريم*/
+.perant-advant{
+ width: 100%;
+ height: 100vh;
+ background-color: rgb(9, 9, 87);
+ margin-top: 100px;
+ position: relative;
+
+}
+.line-adv{
+    width: 100;
+    height: 3;
+   background-color: aliceblue;
+    margin: auto;
+    margin-top: 10px;
+}
+.div-adv{
+  position: absolute;
+    width: 700px;
+    height: 600px;
+    background-color: rgb(230, 227, 221);
+    margin-left: 93;
+    margin-top: 50px;
+    border-radius: 20px 80px;
+    border: 3px solid black;
+}
+.div-adv:hover{
+    cursor: pointer;
+    opacity: 0.9;
+}
+.title-adv{
+
+    text-align: center;
+    color: #ffffff;
+    font-size: 30px;
+    padding-top: 30px;
+}
+.img-adv{
+    width: 400;
+    height: 600;
+    margin-left: 980px;
+    margin-top: 50px;
+}
+.titl-adv{
+   margin-left: 5px;
+   margin-top: 10px;
+   color: rgb(9, 9, 87);;
+}
+.list-adv li{
+    color: rgb(10, 10, 111);
+}
+li{
+    margin-left: 20px;
+    margin-top: 10px;
+    
+}
+.list-adv{
+    margin-left: 20px;
+    color: rgb(10, 10, 77);
+}
+/* ////////////////////////////////////////////////////////////////////////// نادين*/
+ .title-app{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 90px;
+
+}
+
+.line-app{
+    width: 70px;
+    height: 3px;
+    background-color: rgb(2, 2, 66);
+    margin-left: 730px;
+    margin-top: 18px;
+}
+.i{
+    display: block;
+    width: 250px;
+    height: 250px;
+    background-image: url(../image/15.jpg);
+    border-radius: 50%;
+    background-position: center;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin: 200px  100px  100px  640px;
+}
+.cont{
+    position: relative;
+
+}
+.box{
+    position: absolute;
+    width: 400px;
+    padding: 24px;
+    color: rgb(230, 201, 137);
+    background-color: rgb(2, 2, 66);
+   
+}
+.t-r{
+    top: -151px;
+    right: 140px;
+    border-radius: 70px 10px;
+    border-style: solid;
+    text-align: center;
+}
+.t-l{
+    top: -150px;
+    left: 210px;
+    border-radius: 10px 70px;
+    border-style: solid;
+    text-align: center;
+}
+.right{
+    bottom: 12px;
+    right: 12px;
+    border-radius: 70px 10px;
+    border-style: solid;
+    text-align: center;
+}
+.left{
+    bottom: 15px;
+    left: 12px;
+    border-radius: 10px 70px;
+    border-style: solid;
+    text-align: center;
+}
+.b-r{
+    bottom: -200px;
+    right: 170px;
+    border-radius: 10px 70px;
+    border-style: solid;
+    text-align: center;
+}
+.b-l{
+    bottom: -200px;
+    left: 210px;
+    border-radius: 70px 10px;
+    border-style: solid;
+    text-align: center;
+}
+.tra{
+    color: rgb(191, 173, 119); ;
+    margin-top: 3px;
+}  
+  
+/* //////////////////////////////////////////////////////////////////////////ياسمين*/
+.tab{
+    width: 100%;
+    background-color:rgb(2,2,66);
+    margin-top: 280px;
+
+} 
+
+table {
+ border-collapse: separate;
+ border-spacing: 4px;
+  width: 80%;
+ margin: auto;
+ cursor: pointer;
+ }
+ table:hover{
+    opacity: 0.9;
+ }
+ table th {
+  border: 2px solid #dadeed ;
+padding: 10px;
+border-radius: 6px;
+font-family: 'Baloo 2',cursive;
+font-weight: 100;
+text-align: center;
+background-color: #dadeed;
+ }
+ table td {
+border: 2px solid  white;
+padding: 10px;
+border-radius: 6px;
+text-align: center;
+background-color: white;
+ 
+ }
+caption {
+font-family: 'Baloo 2',cursive;
+font-size: 40px;
+font-weight: 300;
+color: #eaecef;
+text-align: center;
+letter-spacing: 1px;
+}
+.field {
+text-align: center;
+font-family: 'Baloo 2',cursive;
+font-weight: 100;
+background-color: #b8c2e8;
+border: 2px solid  #b8c2e8;
+}
+/*/////////////////////////////////////////////////////////////////////////نهاد*/
+.conclusion{
+    width: 100%;
+    height: 100vh;
+    /* background-color: rgba(2, 2, 66); */
+    position: relative;
+}
+.content-conclusion{
+    position: absolute;
+ width: 50%;
+ text-align: center;
+
+ top: 50%;
+ left:50%;
+ transform: translate(-50%,-50%);
+}
+/* .titl-conclusion{
+    color: #ffffff;
+} */
+ .btn-conclusion{
+    width: 120px;
+    height: 45px;
+    border-radius: 25px;
+    background-color: rgb(2, 2, 66);
+    margin-top: 10px;
+    font-size: 20px;
+ }
